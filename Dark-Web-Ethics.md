@@ -8,7 +8,7 @@ Dark Web Ethics
 
 
 
-        As the DarkWeb has developed over the years we have seen many situations play out where it’s uses are both
+ As the DarkWeb has developed over the years we have seen many situations play out where it’s uses are both
 
  positive and negative. The Silk Road, a notorious illegal eBay of sorts on the DarkWeb, was a place where literally 
 
@@ -22,16 +22,17 @@ use today. But due to the far reaching potential that the DarkWeb possess is it 
 
 entity as a whole, or even possible? 
 
-	Living in North Korea for instance where such websites like Facebook and Youtube have been cut off to the public
+
+Living in North Korea for instance where such websites like Facebook and Youtube have been cut off to the public
 
  is a serious infringement on a particularly important human right, the freedom of speech, the anonymity the DarkWeb’s Tor 
 
 Browser allows for citizens of underprivileged countries is of great importance to their civil rights. This freedom exists 
 
-
 in the Wild West of the internet though, and what else comes in the lawless west? 
 
-	After the Silk Road was disbanded in 2015 Silk Road 2.0 quickly appeared and business went back to normal, selling 
+
+After the Silk Road was disbanded in 2015 Silk Road 2.0 quickly appeared and business went back to normal, selling 
 
 prostitution, discounted U.S. currency, documentation for identity theft, murder-for-hire services, and the selling of 
 
