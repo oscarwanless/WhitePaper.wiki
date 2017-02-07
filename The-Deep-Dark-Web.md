@@ -18,6 +18,19 @@ Living in North Korea for instance where such websites like Facebook and Youtube
 
 After the Silk Road was disbanded in 2015 Silk Road 2.0 quickly appeared and business went back to normal, selling prostitution, discounted U.S. currency, documentation for identity theft, murder-for-hire services, and the selling of endangered animal parts. [2] All of this comes with the privilege of one's freedom of speech on the Darkweb. The illegal activity that takes place here will not stop, the anonymity given by Darkweb keeps all these dealings mostly out of reach of the law. This anonymity really is the greatest of freedom the Darkweb provides, no governments have control over the Darkweb creating a safe asylum for those who wish to speak of injustices their rulers may have invoked upon them. These are the benefits of the Darkweb and without them it seems that criminals would simply thrive amongst the anonymous, untraceable Darkweb. 
 
+
+## What are Hidden Services?
+
+In addition to concealing a user's identity and location, certain websites and services can also be anonymously hosted on Tor, to evade censorship and surveillance. These are colloquially known as "hidden services", for that reason. Contrary to popular perception, hidden services are not exclusively used by the criminal underworld. In actually, the spectrum of Tor users and services spans almost every kind of person and institution imaginable. Many people and organizations use Tor for perfectly honorable and/or legitimate purposes. These people include journalists and activists in repressive countries, people trying to circumvent censorship, and law enforcement. 
+
+Naturally, there are certainly many who use Tor for far more nefarious purposes, like selling various forms of contraband, as well as offer and recruit illegal services. Still, it could be argued that these sinister elements of the darknet give Tor as a whole a worse reputation then they deserve.
+
+## Examples
+
+Along with various clandestine services, many surface web services have parallel hidden services on Tor. Some examples of these include the search engine DuckDuckGo (http://3g2upl4pq6kufc4m.onion/), and even Facebook (facebookcorewwwi.onion) now operates a hidden service to allow users in countries where Facebook might be censored to access the service.
+
+On the far less savory end of hidden services, you have sites like the notorious Silk Road marketplace, which has had multiple incarnations. Services such as these have become infamous for providing anonymous access to illegal goods and services such as drugs, arms, malware and various illicit services for hire. 
+
 ##How Tor Works
 
 Tor uses a technique known as onion routing. Onion routing is an internet protocol which is used to conceal a user’s IP address, by routing it through a series of proxy nodes, maintain by a global network of volunteers, and encrypting the traffic in transit. Each node can only know the identity of the previous node, making it so a given relay in the Tor network cannot know the complete route of the user’s data, and by extension, their identity. Each “hop” through the Tor network uses a separate key pair to make traffic further untraceable.
