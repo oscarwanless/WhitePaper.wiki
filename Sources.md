@@ -14,3 +14,5 @@ ivpn "An introduction to TOR vs I2P" https://www.ivpn.net/privacy-guides/an-intr
 geti2p "A gentle introduction to I2P" https://geti2p.net/en/docs/how/intro
 
 geti2p "A comparison of TOR and I2P" https://geti2p.net/en/comparison/tor
+
+https://www.vpnmentor.com/blog/pros-cons-i2p-network/
