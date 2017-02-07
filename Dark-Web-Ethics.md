@@ -1,4 +1,5 @@
-deepwebiceberg.jpg 
+https://qph.ec.quoracdn.net/main-qimg-5d4d2bdcafb1f42bbc1668d9d2cfebbb-c
+
 
 The part of internet that is used daily is known as the surface web. It makes up approximately 4% of the internet. The rest, beyond the visible and easily accessible is in the deep web and Darknet. Deep web (coined by Mike Bergman in 2000) is unindexed content, it is sites that cannot be accessed via traditional search engine like on-demand content, banking, email, databases. Dark web, sometimes used synonymously with deep web, is accessible only with specific software, most commonly via Tor (the Onion Router) or I2P (the Invisible Internet Project). 
 
@@ -8,7 +9,19 @@ Accessing the Darknet is not a technical and complicated task but it should be r
 
 The easiest beginner solution is Tor <https://www.torproject.org/projects/torbrowser.html.en>. It looks like a regular browser and is small enough that it can be run from a memory stick. It should be noted that NSA targets every download of TOR and then targets that IP address so the best solution is to download it using public terminal at a library or college. Anything done using Tor should be done only on Tor, no mixing accounts (e.g. using your regular email or other accounts, also no using tor email on regular browser) or any nicknames that could be traced back. Using account based systems should only be done on private networks. Information is very commonly traded commodity in both Clearnet (visible internet) and Darknet. SSD<https://ssd.eff.org/> (Surveillance Self-Defence) offers guidance for maximizing anonymity and personal security.
 
+How Tor Works
 
+Tor uses a technique known as onion routing. Onion routing is an internet protocol which is used to conceal a user’s IP address, by routing it through a series of proxy nodes, maintain by a global network of volunteers, and encrypting the traffic in transit. Each node can only know the identity of the previous node, making it so a given relay in the Tor network cannot know the complete route of the user’s data, and by extension, their identity. Each “hop” through the Tor network uses a separate key pair to make traffic further untraceable.
+
+(diagram of Tor network here)
+
+Exit Nodes
+
+Exit nodes are nodes in the Tor network which serve as exit points for the user’s traffic. This node can see what data the user requested, but it cannot see the user’s identity. Exit nodes are sometimes considered to be the weak point(s) in the Tor network, and are often heavily monitored by law enforcement.
+
+Limitations & Risks
+
+While Tor has proven to be a highly effective means of anonymizing a user while said user’s traffic is traveling through the Tor network, Tor cannot mask a user entering and exiting the network. Most Tor users use the Tor browser bundle, or TBB. The TBB is forked from the popular Firefox browser, and therefore often carries certain exploits from Firefox. In 2016, a zero-day-exploit in Firefox was used to comprise the identities of users of the TBB on Windows, OSX, and Linux.
 
 As the Darkweb has developed over the years we have seen many situations play out where it’s uses are both positive and negative. The Silk Road, a notorious illegal eBay of sorts on the Darkweb, was a place where literally anything you can imagine was for sale, I have seen drugs and weapons for sale with my own eyes on this site, clearly this has some serious ramifications that can cause large amounts of harm. Hence it became imperative for the police to track down Ross Ulbricht in May of 2015 and arrest him to serve life in prison [1]. This application of the Darkweb is still in use today. But due to the far reaching potential that the Darkweb possess is it justified to take action against this entity as a whole, or even possible? 
 
