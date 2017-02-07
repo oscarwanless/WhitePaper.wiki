@@ -18,7 +18,7 @@ After the Silk Road was disbanded in 2015 Silk Road 2.0 quickly appeared and bus
 
 Tor uses a technique known as onion routing. Onion routing is an internet protocol which is used to conceal a user’s IP address, by routing it through a series of proxy nodes, maintain by a global network of volunteers, and encrypting the traffic in transit. Each node can only know the identity of the previous node, making it so a given relay in the Tor network cannot know the complete route of the user’s data, and by extension, their identity. Each “hop” through the Tor network uses a separate key pair to make traffic further untraceable.
 
-![tor diagram](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiQh_q7gv_RAhXMylQKHc4eAoUQjRwIBw&url=https%3A%2F%2Fwww.torproject.org%2Fabout%2Foverview&psig=AFQjCNFPm2wXAITHl_4zn4oi35XgAhyE6A&ust=1486592423093993)
+![tor diagram](https://www.torproject.org/images/htw2.png)
 
 ###Exit Nodes
 
