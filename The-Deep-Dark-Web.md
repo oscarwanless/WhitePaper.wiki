@@ -10,6 +10,8 @@ Accessing the Darknet is not a technical and complicated task but it should be r
 
 The easiest beginner solution is [TOR](https://www.torproject.org/projects/torbrowser.html.en). It looks like a regular browser and is small enough that it can be run from a memory stick. It should be noted that NSA targets every download of TOR and then targets that IP address so the best solution is to download it using public terminal at a library or college. Anything done using TOR should be done only on TOR, no mixing accounts (e.g. using your regular email or other accounts, also no using TOR email on regular browser) or any nicknames that could be traced back. Using account based systems should only be done on private networks. Information is very commonly traded commodity in both Clearnet (visible internet) and Darknet. [SSD](https://ssd.eff.org/) (Surveillance Self-Defence) offers guidance for maximizing anonymity and personal security.
 
+So, what is Tor? How does it work? What does it have to offer, and what are the ongoing ethical debates surrounding it? The following literature attempts to demystify these concepts. 
+
 ##Ethics
 
 As the Darkweb has developed over the years we have seen many situations play out where it’s uses are both positive and negative. The Silk Road, a notorious illegal eBay of sorts on the Darkweb, was a place where literally anything you can imagine was for sale, I have seen drugs and weapons for sale with my own eyes on this site, clearly this has some serious ramifications that can cause large amounts of harm. Hence it became imperative for the police to track down Ross Ulbricht, founder of the Silk Road, in May of 2015 and arrest him to serve life in prison [1]. This application of the Darkweb is still in use today. But due to the far reaching potential that the Darkweb possess is it justified to take action against this entity as a whole, or even possible? 
@@ -18,6 +20,15 @@ Living in North Korea for instance where such websites like Facebook and Youtube
 
 After the Silk Road was disbanded in 2015 Silk Road 2.0 quickly appeared and business went back to normal, selling prostitution, discounted U.S. currency, documentation for identity theft, murder-for-hire services, and the selling of endangered animal parts. [2] All of this comes with the privilege of one's freedom of speech on the Darkweb. The illegal activity that takes place here will not stop, the anonymity given by Darkweb keeps all these dealings mostly out of reach of the law. This anonymity really is the greatest of freedom the Darkweb provides, no governments have control over the Darkweb creating a safe asylum for those who wish to speak of injustices their rulers may have invoked upon them. These are the benefits of the Darkweb and without them it seems that criminals would simply thrive amongst the anonymous, untraceable Darkweb. 
 
+##How TOR Works
+
+TOR uses a technique known as onion routing. Onion routing is an internet protocol which is used to conceal a user’s IP address, by routing it through a series of proxy nodes, maintain by a global network of volunteers, and encrypting the traffic in transit. Each node can only know the identity of the previous node, making it so a given relay in the TOR network cannot know the complete route of the user’s data, and by extension, their identity. Each “hop” through the TOR network uses a separate key pair to make traffic further untraceable.
+
+![tor diagram](https://www.torproject.org/images/htw2.png)
+
+###Exit Nodes
+
+Exit nodes are nodes in the TOR network which serve as exit points for the user’s traffic. This node can see what data the user requested, but it cannot see the user’s identity. Exit nodes are sometimes considered to be the weak point(s) in the TOR network, and are often heavily monitored by law enforcement.
 
 ### What are Hidden Services?
 
@@ -31,15 +42,7 @@ Along with various clandestine services, many surface web services have parallel
 
 On the far less savory end of hidden services, you have sites like the notorious Silk Road marketplace, which has had multiple incarnations. Services such as these have become infamous for providing anonymous access to illegal goods and services such as drugs, arms, malware and various illicit services for hire. 
 
-##How TOR Works
-
-TOR uses a technique known as onion routing. Onion routing is an internet protocol which is used to conceal a user’s IP address, by routing it through a series of proxy nodes, maintain by a global network of volunteers, and encrypting the traffic in transit. Each node can only know the identity of the previous node, making it so a given relay in the TOR network cannot know the complete route of the user’s data, and by extension, their identity. Each “hop” through the TOR network uses a separate key pair to make traffic further untraceable.
-
-![tor diagram](https://www.torproject.org/images/htw2.png)
-
-###Exit Nodes
-
-Exit nodes are nodes in the TOR network which serve as exit points for the user’s traffic. This node can see what data the user requested, but it cannot see the user’s identity. Exit nodes are sometimes considered to be the weak point(s) in the TOR network, and are often heavily monitored by law enforcement.
+It should be noted, however, that TOR is not infallible. There are inevitably limits to it's ability to protect users, and weaknesses have been found and exploited it in the past. 
 
 ###Limitations & Risks
 
