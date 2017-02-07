@@ -1,3 +1,8 @@
+https://qph.ec.quoracdn.net/main-qimg-5d4d2bdcafb1f42bbc1668d9d2cfebbb-c
+
+http://fembotcollective.org/blog/2015/05/06/toolkit-anonymous/
+
+
 Eithical IT. “White Paper: The Dark Web.” http://www.ethicalit.net/resources/Ethical%20IT%20White%20Paper%20-%20The%20Dark%20Web.pdf
 
 Center for Digital Ethics & Policy. “Ethical Pros and Cons of the Darknet”, Marc Davis. http://digitalethics.org/essays/ethical-pros-and-cons-of-the-darknet/
