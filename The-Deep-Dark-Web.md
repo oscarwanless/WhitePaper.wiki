@@ -6,6 +6,8 @@ Darknet has many uses and despite stigma of being mostly criminal (drugs, weapon
 
 Accessing the Darknet is not a technical and complicated task but it should be remembered that "there is no such thing as absolute anonymity. From server handshakes to video and keystroke surveillance, someone always knows – this should be [..] number one assumption."
 
+![](https://slack-imgs.com/?c=1&url=https%3A%2F%2Fi2.wp.com%2Fwww.deepwebtech.com%2Fwp-content%2Fuploads%2FDeepvsDarkIceberg.jpg%3Fw%3D960)
+
 The easiest beginner solution is [TOR](https://www.torproject.org/projects/torbrowser.html.en). It looks like a regular browser and is small enough that it can be run from a memory stick. It should be noted that NSA targets every download of TOR and then targets that IP address so the best solution is to download it using public terminal at a library or college. Anything done using Tor should be done only on Tor, no mixing accounts (e.g. using your regular email or other accounts, also no using tor email on regular browser) or any nicknames that could be traced back. Using account based systems should only be done on private networks. Information is very commonly traded commodity in both Clearnet (visible internet) and Darknet. [SSD](https://ssd.eff.org/) (Surveillance Self-Defence) offers guidance for maximizing anonymity and personal security.
 
 ###Ethics
