@@ -1,52 +1,20 @@
-Dan Micheli
+deepwebiceberg.jpg 
 
-2/3/17
+The part of internet that is used daily is known as the surface web. It makes up approximately 4% of the internet. The rest, beyond the visible and easily accessible is in the deep web and Darknet. Deep web (coined by Mike Bergman in 2000) is unindexed content, it is sites that cannot be accessed via traditional search engine like on-demand content, banking, email, databases. Dark web, sometimes used synonymously with deep web, is accessible only with specific software, most commonly via Tor (the Onion Router) or I2P (the Invisible Internet Project). 
 
-ITC 220
+Darknet has many uses and despite stigma of being mostly criminal (drugs, weapons, assassins, counterfeiting, pornography, malware, information), it is also used for non-criminal purposes like political activism (especially in countries with little to no free speech and restricted internet use but also in unstable nations), privacy (businesses keeping certain topics to Darknet to avoid fraud and forged information, individuals using forums and blogs for support, for private or controversial topics), research (especially anything related to security), journalism (communication and censorship avoidance), law enforcement (sting operations, and keeping government IP addresses out of web logs) 
 
-Dark Web Ethics
+Accessing the Darknet is not a technical and complicated task but it should be remembered that "there is no such thing as absolute anonymity. From server handshakes to video and keystroke surveillance, someone always knows – this should be [..] number one assumption." http://fembotcollective.org/blog/2015/05/06/toolkit-anonymous/
 
-
-
- As the DarkWeb has developed over the years we have seen many situations play out where it’s uses are both
-
- positive and negative. The Silk Road, a notorious illegal eBay of sorts on the DarkWeb, was a place where literally 
-
-anything you can imagine was for sale, I have seen drugs and weapons for sale with my own eyes on this site, clearly this
-
- has some serious ramifications that can cause large amounts of harm. Hence it became imperative for the police to track
-
- down Ross Ulbricht in May of 2015 and arrest him to serve life in prison [1]. This application of the DarkWeb is still in 
-
-use today. But due to the far reaching potential that the DarkWeb possess is it justified to take action against this 
-
-entity as a whole, or even possible? 
+The easiest beginner solution is Tor <https://www.torproject.org/projects/torbrowser.html.en>. It looks like a regular browser and is small enough that it can be run from a memory stick. It should be noted that NSA targets every download of TOR and then targets that IP address so the best solution is to download it using public terminal at a library or college. Anything done using Tor should be done only on Tor, no mixing accounts (e.g. using your regular email or other accounts, also no using tor email on regular browser) or any nicknames that could be traced back. Using account based systems should only be done on private networks. Information is very commonly traded commodity in both Clearnet (visible internet) and Darknet. SSD<https://ssd.eff.org/> (Surveillance Self-Defence) offers guidance for maximizing anonymity and personal security.
 
 
-Living in North Korea for instance where such websites like Facebook and Youtube have been cut off to the public
 
- is a serious infringement on a particularly important human right, the freedom of speech, the anonymity the DarkWeb’s Tor 
+As the Darkweb has developed over the years we have seen many situations play out where it’s uses are both positive and negative. The Silk Road, a notorious illegal eBay of sorts on the Darkweb, was a place where literally anything you can imagine was for sale, I have seen drugs and weapons for sale with my own eyes on this site, clearly this has some serious ramifications that can cause large amounts of harm. Hence it became imperative for the police to track down Ross Ulbricht in May of 2015 and arrest him to serve life in prison [1]. This application of the Darkweb is still in use today. But due to the far reaching potential that the Darkweb possess is it justified to take action against this entity as a whole, or even possible? 
 
-Browser allows for citizens of underprivileged countries is of great importance to their civil rights. This freedom exists 
+Living in North Korea for instance where such websites like Facebook and Youtube have been cut off to the public is a serious infringement on a particularly important human right, the freedom of speech, the anonymity the Darkweb’s Tor browser allows for citizens of underprivileged countries is of great importance to their civil rights. This freedom exists in the Wild West of the internet though, and what else comes in the lawless west? 
 
-in the Wild West of the internet though, and what else comes in the lawless west? 
-
-
-After the Silk Road was disbanded in 2015 Silk Road 2.0 quickly appeared and business went back to normal, selling 
-
-prostitution, discounted U.S. currency, documentation for identity theft, murder-for-hire services, and the selling of 
-
-endangered animal parts. [2] All of this comes with the privilege of one's freedom of speech on the DarkWeb. The illegal 
-
-activity that takes place here will not stop, the anonymity given by DarkWeb keeps all these dealings mostly out of reach 
-
-of the law. This anonymity really is the greatest of freedom the DarkWeb provides, no governments have control over the 
-
-DarkWeb creating a safe asylum for those who wish to speak of injustices their rulers may have invoked upon them. These 
-
-are the benefits of the DarkWeb and without them it seems that criminals would simply thrive amongst the anonymous, 
-
-untraceable DarkWeb. 
+After the Silk Road was disbanded in 2015 Silk Road 2.0 quickly appeared and business went back to normal, selling prostitution, discounted U.S. currency, documentation for identity theft, murder-for-hire services, and the selling of endangered animal parts. [2] All of this comes with the privilege of one's freedom of speech on the Darkweb. The illegal activity that takes place here will not stop, the anonymity given by Darkweb keeps all these dealings mostly out of reach of the law. This anonymity really is the greatest of freedom the Darkweb provides, no governments have control over the Darkweb creating a safe asylum for those who wish to speak of injustices their rulers may have invoked upon them. These are the benefits of the Darkweb and without them it seems that criminals would simply thrive amongst the anonymous, untraceable Darkweb. 
 
 
 
