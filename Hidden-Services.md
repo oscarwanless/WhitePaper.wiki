@@ -1,7 +1,9 @@
 
 # What are Hidden Services?
 
-In addition to concealing a user's identity and location, certain websites and services can also be anonymously hosted on Tor, to evade censorship and surveillance. These are colloquially known as "hidden services", for that reason. Contrary to popular perception, hidden services are not exclusively used by the criminal underworld. In actually, the spectrum of Tor users and services spans almost every kind of person and institution imaginable.    
+In addition to concealing a user's identity and location, certain websites and services can also be anonymously hosted on Tor, to evade censorship and surveillance. These are colloquially known as "hidden services", for that reason. Contrary to popular perception, hidden services are not exclusively used by the criminal underworld. In actually, the spectrum of Tor users and services spans almost every kind of person and institution imaginable. Many people and organizations use Tor for perfectly honorable and/or legitimate purposes. These people include journalists and activists in repressive countries, people trying to circumvent censorship, and law enforcement. 
+
+Naturally, there are certainly many who use Tor for far more nefarious purposes, like selling various forms of contraband, as well as offer and recruit illegal services. Still, it could be argued that these sinister elements of the darknet give Tor as a whole a worse reputation then they [deserve](https://github.com/oscarwanless/WhitePaper/wiki/Dark-Web-Ethics).    
 
 # Examples
 
