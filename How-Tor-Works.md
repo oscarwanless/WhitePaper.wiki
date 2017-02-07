@@ -4,4 +4,9 @@ Tor uses a technique, known as onion routing. Onion routing is an internet proto
 
 # Exit Nodes
 
-Exit nodes are nodes in the Tor network which serve as exit points for the user’s traffic. This node can see what data the user requested, but it cannot see the user’s identity. Exit nodes are sometimes considered to be the weak point(s) in the Tor network, and are often heavily monitored by law enforcement.   
+Exit nodes are nodes in the Tor network which serve as exit points for the user’s traffic. This node can see what data the user requested, but it cannot see the user’s identity. Exit nodes are sometimes considered to be the weak point(s) in the Tor network, and are often heavily monitored by law enforcement. 
+
+# Limitations & Risks
+
+While Tor has proven to be a highly effective means of anonymizing a user while said user’s traffic is traveling through the Tor network, Tor cannot mask a user entering and exiting the network.  
+Most Tor users use the Tor browser bundle, or TBB. The TBB is forked from the popular Firefox browser, and therefore often carries certain exploits from Firefox. In 2016, a zero-day-exploit in Firefox was used to comprise the identities of users of the TBB on Windows, OSX, and Linux.   
