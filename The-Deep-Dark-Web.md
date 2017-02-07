@@ -19,13 +19,13 @@ Living in North Korea for instance where such websites like Facebook and Youtube
 After the Silk Road was disbanded in 2015 Silk Road 2.0 quickly appeared and business went back to normal, selling prostitution, discounted U.S. currency, documentation for identity theft, murder-for-hire services, and the selling of endangered animal parts. [2] All of this comes with the privilege of one's freedom of speech on the Darkweb. The illegal activity that takes place here will not stop, the anonymity given by Darkweb keeps all these dealings mostly out of reach of the law. This anonymity really is the greatest of freedom the Darkweb provides, no governments have control over the Darkweb creating a safe asylum for those who wish to speak of injustices their rulers may have invoked upon them. These are the benefits of the Darkweb and without them it seems that criminals would simply thrive amongst the anonymous, untraceable Darkweb. 
 
 
-## What are Hidden Services?
+### What are Hidden Services?
 
 In addition to concealing a user's identity and location, certain websites and services can also be anonymously hosted on Tor, to evade censorship and surveillance. These are colloquially known as "hidden services", for that reason. Contrary to popular perception, hidden services are not exclusively used by the criminal underworld. In actually, the spectrum of Tor users and services spans almost every kind of person and institution imaginable. Many people and organizations use Tor for perfectly honorable and/or legitimate purposes. These people include journalists and activists in repressive countries, people trying to circumvent censorship, and law enforcement. 
 
 Naturally, there are certainly many who use Tor for far more nefarious purposes, like selling various forms of contraband, as well as offer and recruit illegal services. Still, it could be argued that these sinister elements of the darknet give Tor as a whole a worse reputation then they deserve.
 
-## Examples
+### Examples
 
 Along with various clandestine services, many surface web services have parallel hidden services on Tor. Some examples of these include the search engine DuckDuckGo (http://3g2upl4pq6kufc4m.onion/), and even Facebook (facebookcorewwwi.onion) now operates a hidden service to allow users in countries where Facebook might be censored to access the service.
 
@@ -55,11 +55,11 @@ The Invisible Internet Project (I2P) routes differently than TOR. At its heart, 
 
 ![i2p](https://geti2p.net/_static/images/net.png)
 
-##Benefits of TOR  
+###Benefits of TOR  
 
 TOR has a much bigger user-base and has much more visibility in the academic and hacker communities. TOR has solved a lot of the scaling issues that I2P still has, which limits them from growing. The reason for this is that TOR is much more recognized and has way more developers than I2P. It is also funded by a lot of organizations and donors. 
 
 
-##Benefits of I2P  
+###Benefits of I2P  
 
 I2P was specifically made for hidden services, unlike TOR which is more general, and is therefore much faster. It also uses garlic routing, which encrypts multiple messages at once to make it more difficult for attackers to perform traffic analysis (and law enforcement). Peers are selected through ranking and capacity, unlike TOR that takes a node for its claimed capacity. I2P uses packet switching instead of Tor’s circuit switching, which means transparent load balancing of messages across multiple peers, rather than a single path. Essentially, all peers participate in routing for others. And lastly, I2P uses its own API rather than TOR which uses SOCKS, hence making it safer to use.  
