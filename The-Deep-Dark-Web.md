@@ -38,7 +38,7 @@ TOR uses a technique known as onion routing. Onion routing is an internet protoc
 
 ###Exit Nodes
 
-Exit nodes are nodes in the TOR network which serve as exit points for the user’s traffic. This node can see what data the user requested, but it cannot see the user’s identity. Exit nodes are sometimes considered to be the weak point(s) in the TOR network, and are often heavily monitored by law enforcement.
+Exit nodes are nodes in the TOR network which serve as exit points for the user’s traffic. This node can see what data the user requested, but it cannot see the user’s identity. Exit nodes are sometimes considered to be the weak point(s) in the TOR network, and are often heavily monitored by law enforcement to do traffic analysis on hidden services. 
 
 ### What are Hidden Services?
 
