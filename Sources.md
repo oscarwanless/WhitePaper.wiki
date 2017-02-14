@@ -15,3 +15,9 @@
 8 - "Anonymous Activism/Tor for Feminists." Fembot Collective. N.p., 06 May 2015. Web. 14 Feb. 2017. http://fembotcollective.org/blog/2015/05/06/toolkit-anonymous/
 
 9 - Mediaworks, TechBuzzIn. "Beginners Guide to Dark Web Exploration." TechBuzzIn™. TechBuzzIn Mediaworks, 09 Jan. 2017. Web. 14 Feb. 2017. https://www.techbuzzin.com/blog/2017/01/10/beginners-guide-dark-web-exploration/
+
+10 - "Deep Web Technologies." Deep Web Technologies Federated Search. N.p., n.d. Web. 14 Feb. 2017. http://www.deepwebtech.com/
+
+11 - ByAstonishminds. "Is DARPA Memex search engine Google killer ? - watch out." Astonishminds. N.p., 11 Nov. 2016. Web. 14 Feb. 2017. http://www.astonishminds.com/is-darpa-memex-search-engine-google-killer-watch-out/
+
+12 - Project, Inc. The Tor. "Tor." Tor Project: Overview. N.p., n.d. Web. 14 Feb. 2017. https://www.torproject.org/about/overview.html.en
