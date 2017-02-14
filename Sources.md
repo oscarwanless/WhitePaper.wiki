@@ -1,18 +1,17 @@
-https://qph.ec.quoracdn.net/main-qimg-5d4d2bdcafb1f42bbc1668d9d2cfebbb-c
-
-http://fembotcollective.org/blog/2015/05/06/toolkit-anonymous/
-
-
 1 - Eithical IT. “White Paper: The Dark Web.” http://www.ethicalit.net/resources/Ethical%20IT%20White%20Paper%20-%20The%20Dark%20Web.pdf
 
-2 - Center for Digital Ethics & Policy. “Ethical Pros and Cons of the Darknet”, Marc Davis. http://digitalethics.org/essays/ethical-pros-and-cons-of-the-darknet/
+2 - "Ethical Pros and Cons of the Darknet." Center for Digital Ethics and Policy | Loyola University Chicago. N.p., 23 Apr. 2014. Web. 14 Feb. 2017. http://digitalethics.org/essays/ethical-pros-and-cons-of-the-darknet/
 
-bestVPN "What is I2P? An Idiots Guide" https://www.bestvpn.com/blog/8360/i2p-idiots-introduction/
+3 - Crawford, Written By Douglas. "What is I2P - An Idiot's Introduction - BestVPN.com." BestVPN.com. N.p., 23 Nov. 2016. Web. 14 Feb. 2017. https://www.bestvpn.com/blog/8360/i2p-idiots-introduction/
 
-ivpn "An introduction to TOR vs I2P" https://www.ivpn.net/privacy-guides/an-introduction-to-tor-vs-i2p
+4 - "An Introduction to Tor vs I2P." IVPN Blog RSS 092. N.p., n.d. Web. 14 Feb. 2017. https://www.ivpn.net/privacy-guides/an-introduction-to-tor-vs-i2p
 
-geti2p "A gentle introduction to I2P" https://geti2p.net/en/docs/how/intro
+5 - "A Gentle Introduction to How I2P Works." A Gentle Introduction to How I2P Works - I2P. N.p., n.d. Web. 14 Feb. 2017. https://geti2p.net/en/docs/how/intro
 
-geti2p "A comparison of TOR and I2P" https://geti2p.net/en/comparison/tor
+6 - "I2P Compared to Tor." I2P Compared to Tor - I2P. N.p., n.d. Web. 14 Feb. 2017. https://geti2p.net/en/comparison/tor
 
-https://www.vpnmentor.com/blog/pros-cons-i2p-network/
+7 - "The Privacy Pros and Cons of the I2P Network." VpnMentor. N.p., 08 June 2016. Web. 14 Feb. 2017. https://www.vpnmentor.com/blog/pros-cons-i2p-network/
+
+8 - "Anonymous Activism/Tor for Feminists." Fembot Collective. N.p., 06 May 2015. Web. 14 Feb. 2017. http://fembotcollective.org/blog/2015/05/06/toolkit-anonymous/
+
+9 - Mediaworks, TechBuzzIn. "Beginners Guide to Dark Web Exploration." TechBuzzIn™. TechBuzzIn Mediaworks, 09 Jan. 2017. Web. 14 Feb. 2017. https://www.techbuzzin.com/blog/2017/01/10/beginners-guide-dark-web-exploration/
