@@ -1,4 +1,4 @@
-###Authors: Oscar Wanless, Anu Slorah, Dana Lockwood and Dan Micheli
+###Authors: Oscar Wanless, Anu Slorah, Dana Lockwood and Dan Micheli   
 ###Published: February 13 - 2017
 
 ##Abstract
