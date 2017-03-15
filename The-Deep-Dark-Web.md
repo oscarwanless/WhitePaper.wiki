@@ -1,7 +1,7 @@
-###Authors: Oscar Wanless, Anu Slorah, Dana Lockwood and Dan Micheli   
-###Published: February 13 - 2017
+### Authors: Oscar Wanless, Anu Slorah, Dana Lockwood and Dan Micheli   
+### Published: February 13 - 2017
 
-##Abstract
+## Abstract
 
 If only a minute part of the internet is indexed by search engines into what is called 'the surface web' what other parts of the internet exist and what are they used for? There is a place that most of us are probably familiar with, in this day and age, after scandals involving creators off one of its cyber black markets was arrested, the Darkweb is where the majority of the internet's content exists. This paper is discussing the benefits and the dilemmas that exist within an unrestricted and unpoliced source of information. From the freedom and liberties that are allowed to those with restricted rights, to the sales of narcotics, to hit men, to child prostitution. These problems are so drastic that the Federal government has taken an interest in investing in their own Darkweb search engine, Memex.
 
@@ -34,7 +34,7 @@ The easiest beginner solution to access the Darkweb is [TOR](https://www.torproj
 
 ##How TOR Works
 
-TOR uses a technique known as onion routing. Onion routing is an internet protocol used to conceal a user's IP address by routing it through a series of proxy nodes. It is maintained by a global network of volunteers, and it encrypts the traffic in transit. Each node can only know the identity of the previous node, making it so a given relay in the TOR network cannot know the complete route of the user’s data, and by extension, their identity. Each “hop” through the TOR network uses a separate key pair to make traffic further untraceable.
+TOR uses a technique known as onion routing. Onion routing is an Internet protocol used to conceal a user's IP address by routing it through a series of proxy nodes. It is maintained by a global network of volunteers, and it encrypts the traffic in transit. Each node can only know the identity of the previous node, making it so a given relay in the TOR network cannot know the complete route of the user’s data, and by extension, their identity. Each “hop” through the TOR network uses a separate key pair to make traffic further untraceable.
 
 ![tor diagram](https://www.torproject.org/images/htw2.png)
 
