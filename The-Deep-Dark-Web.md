@@ -5,7 +5,7 @@
 
 If only a minute part of the internet is indexed by search engines into what is called 'the surface web' what other parts of the internet exist and what are they used for? There is a place that most of us are probably familiar with, in this day and age, after scandals involving creators off one of its cyber black markets was arrested, the Darkweb is where the majority of the internet's content exists. This paper is discussing the benefits and the dilemmas that exist within an unrestricted and unpoliced source of information. From the freedom and liberties that are allowed to those with restricted rights, to the sales of narcotics, to hit men, to child prostitution. These problems are so drastic that the Federal government has taken an interest in investing in their own Darkweb search engine, Memex.
 
-We will find a better understanding of how the Darkweb's total anonymity from both the governments and also from the other elements of the Darkweb users exists by examining "The Onion Router", or TOR,  the browser, which uses adjacent and random nodes of connection to the Darkweb to help IP addresses disappear on their way to the Darkweb's information. 
+We will find a better understanding of how the Darkweb's anonymity from both the governments and also from the other elements of the Darkweb users exists by examining "The Onion Router", or TOR,  the browser, which uses adjacent and random nodes of connection to the Darkweb to help IP addresses disappear on their way to the Darkweb's information. 
 
 ##Introduction
 
