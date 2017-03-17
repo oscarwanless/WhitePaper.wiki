@@ -7,7 +7,7 @@ If only a minute part of the internet is indexed by search engines into what is 
 
 We will find a better understanding of how the Darkweb's anonymity from both the governments and also from the other elements of the Darkweb users exists by examining "The Onion Router", or TOR,  the browser, which uses adjacent and random nodes of connection to the Darkweb to help IP addresses disappear on their way to the Darkweb's information. 
 
-##Introduction
+## Introduction
 
 The part of internet that is used daily is known as the surface web. It makes up approximately 4% of the internet. The rest, beyond the visible and easily accessible is in the deep web and Darknet. Deep web (coined by Mike Bergman in 2000) is unindexed content, it is sites that cannot be accessed via traditional search engine like on-demand content, banking, email, databases. Darkweb, sometimes erroneously used synonymously with deep web, is accessible only with specific software, most commonly via TOR (the Onion Router) or I2P (the Invisible Internet Project). 
 
@@ -17,7 +17,7 @@ Accessing the Darknet is not a technical and complicated task but it should be r
 
 ![](https://slack-imgs.com/?c=1&url=https%3A%2F%2Fi2.wp.com%2Fwww.deepwebtech.com%2Fwp-content%2Fuploads%2FDeepvsDarkIceberg.jpg%3Fw%3D960)
 
-##Ethics
+## Ethics
 
 As the Darkweb has developed over the years we have seen many situations play out where its uses are both positive and negative. The Silk Road, a notorious illegal eBay of sorts, was a place where literally anything you could imagine was for sale. It is relatively easy to find the drugs and weapons for sale on this site, clearly this has some serious ramifications that can cause large amounts of harm. Hence it became imperative for the police to track down Ross Ulbricht, founder of the Silk Road, in May of 2015 and arrest him. He was sentenced to life in prison [1]. This application of the Darkweb is still in use today. But due to the far reaching potential that the Darkweb possess is it justifiable, or even possible, to take action against this entity as a whole? 
 
@@ -32,13 +32,13 @@ After the Silk Road was disbanded in 2015, Silk Road 2.0 quickly appeared and bu
 
 The easiest beginner solution to access the Darkweb is [TOR](https://www.torproject.org/projects/torbrowser.html.en). It looks like a regular browser and is small enough that it can be run from a memory stick. It should be noted that NSA targets every download of TOR and then targets that IP address so the best solution is to download it using public terminal at a library or college. Anything done using TOR should be done only on TOR, no mixing accounts (e.g. using your regular email or other accounts, also no using TOR email on regular browser) or any nicknames that could be traced back. Using account based systems should only be done on private networks. Information is very commonly traded commodity in both Clearnet (visible internet) and Darknet. [SSD](https://ssd.eff.org/) (Surveillance Self-Defence) offers guidance for maximizing anonymity and personal security.
 
-##How TOR Works
+## How TOR Works
 
 TOR uses a technique known as onion routing. Onion routing is an Internet protocol used to conceal a user's IP address by routing it through a series of proxy nodes. It is maintained by a global network of volunteers, and it encrypts the traffic in transit. Each node can only know the identity of the previous node, making it so a given relay in the TOR network cannot know the complete route of the user’s data, and by extension, their identity. Each “hop” through the TOR network uses a separate key pair to make traffic further untraceable.
 
 ![tor diagram](https://www.torproject.org/images/htw2.png)
 
-###Exit Nodes
+### Exit Nodes
 
 Exit nodes are nodes which serve as exit points for the user’s traffic. These nodes can see what data the user requested, but cannot see the user’s identity. Exit nodes are sometimes considered to be the weak point in the TOR network, and are often heavily monitored by law enforcement in order to analyze traffic on hidden services. 
 
@@ -52,12 +52,12 @@ Along with various clandestine services, many surface web services have parallel
 
 It should be noted that TOR is not infallible, there are limits to its ability to protect users.
 
-###Limitations & Risks
+### Limitations & Risks
 
 While TOR has proven to be a highly effective means of anonymizing a user while said user’s traffic is traveling through the TOR network, it cannot mask a user entering and exiting the network. Most TOR users use the TOR browser bundle, or TBB. The TBB is forked from the popular Firefox browser, and therefore often carries certain exploits from Firefox. In 2016, a zero-day-exploit in Firefox was used to compromise the identities of users of the TBB on Windows, OSX, and Linux.
 
 
-##TOR vs I2P   
+## TOR vs I2P   
 
 TOR routing works by wrapping packets in multiple layers of encryption and then sending the packet with its encryption key to each node to unwrap these encryption layers so that the node only knows where to send the packet and where it was received from.  
 
@@ -65,20 +65,20 @@ The Invisible Internet Project (I2P) routes differently than TOR. At its heart, 
 
 ![i2p](https://geti2p.net/_static/images/net.png)
 
-###Pros of TOR  
+### Pros of TOR  
 
 TOR has a much bigger user-base and has more visibility in both the academic and hacker communities. TOR has solved a lot of the scaling issues that I2P still has not, which in turn limits its growth. TOR is better recognized and has signifiantly more developers than I2P. It is also funded by a multitude of organizations and donors. [6]
 
 
-###Pros of I2P  
+### Pros of I2P  
 
 I2P was specifically made for hidden services unlike TOR, which is more general, and is therefore much faster. It uses garlic routing, which encrypts multiple messages at once to make it more difficult for attackers and law enforcement to perform traffic analysis. Peers are selected through ranking and capacity, unlike TOR that chooses a node for its claimed capacity. I2P uses packet switching instead of TOR’s circuit switching, which means transparent load balancing of messages across multiple peers rather than a single path. Essentially, all peers participate in routing for others. And lastly, I2P uses its own API rather than TOR which uses SOCKS, hence making it safer to use. [7]
 
-##Conclusion
+## Conclusion
 
 The internet as a whole is the greatest source of information humans have ever had at their fingertips. As ingenuity creates new needs and new levels of security we have adapted to the Darkweb, a place where security and anonymity reign supreme. The steps taken by Darkweb users to maintain efficiency and anonymity have created a very large portion of content that the internet possesses. Darkweb provides an anonymous arena for political activism but also a play field for criminal affairs. It is not white or black, not pure right or wrong, but rather a gray area of the internet. On the Darkweb it boils down to personal ethics; the big brother is not watching. Unsurprisingly DARPA is trying to get its hand involved. The Darkweb has taken precautions to maintain a sense of security and anonymity for the users that protects them regardless of the misdeeds or political activism or really any action they may take in the Wild West of the internet.
 
-###Sources:
+### Sources:
 
 1 - Eithical IT. “White Paper: The Dark Web.” http://www.ethicalit.net/resources/Ethical%20IT%20White%20Paper%20-%20The%20Dark%20Web.pdf
 
